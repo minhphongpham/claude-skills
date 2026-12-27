@@ -52,7 +52,7 @@ Extract specific, concrete items from the session — not generic placeholders.
 ```markdown
 ---
 mode: solo | teaching
-student: <name, if teaching mode>
+student: <name:teach, if teaching mode>
 source: <topic or file path>
 started: <ISO date>
 ---
